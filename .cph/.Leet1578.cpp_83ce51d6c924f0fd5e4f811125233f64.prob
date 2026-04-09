@@ -1,0 +1,1 @@
+{"name":"Local: Leet1578","url":"/media/vinayak/Coding Space/CP/Leet1578.cpp","tests":[{"id":1762195509108,"input":"4\n5\nabaac\n1 2 3 4 5\n3\nabc\n1 2 3\n5\naabaa\n1 2 3 4 1\n6\naaabaa\n3 2 1 2 5 4","output":"3\n0\n2\n7"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/vinayak/Coding Space/CP/Leet1578.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: H","url":"g:\\CP\\Codeforces Round 1084 (Div. 3)\\H.cpp","tests":[{"id":1772205918650,"input":"4\n3\n1 2 3\n2\n25 67\n8\n6 6 12 18 24 36 42 84\n1\n9557351\n","output":"-1\n5\n12\n7\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"g:\\CP\\Codeforces Round 1084 (Div. 3)\\H.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: Leet2257","url":"/media/vinayak/Coding Space/CP/Leet2257.cpp","tests":[{"id":1762090038985,"input":"1\n4 6\n3 3\n0 0\n1 1\n2 3\n0 1\n2 2\n1 4","output":"7"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/vinayak/Coding Space/CP/Leet2257.cpp","group":"local","local":true}

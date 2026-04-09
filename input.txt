@@ -1,0 +1,13 @@
+1
+3
+D E E
+E L D
+E E E
+E E E
+E E D
+E E E
+E E E
+E E D
+D R E
+0 0 0
+2 2 0

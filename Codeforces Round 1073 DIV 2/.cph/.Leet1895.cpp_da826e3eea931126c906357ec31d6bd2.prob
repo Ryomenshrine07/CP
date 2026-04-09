@@ -1,0 +1,1 @@
+{"name":"Local: Leet1895","url":"/media/vinayak/coding_space/CP/Codeforces Round 1073 DIV 2/Leet1895.cpp","tests":[{"id":1768756684180,"input":"1\n4 5\n7 1 4 5 6\n2 5 1 6 4\n1 5 4 3 2\n1 2 7 3 4","output":"3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/vinayak/coding_space/CP/Codeforces Round 1073 DIV 2/Leet1895.cpp","group":"local","local":true}

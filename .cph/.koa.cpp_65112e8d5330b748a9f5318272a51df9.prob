@@ -1,0 +1,1 @@
+{"name":"Local: koa","url":"g:\\CP\\koa.cpp","tests":[{"id":1772290927627,"input":"7 4\n1 2\n2 3\n3 4\n4 5","output":"18"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"g:\\CP\\koa.cpp","group":"local","local":true}

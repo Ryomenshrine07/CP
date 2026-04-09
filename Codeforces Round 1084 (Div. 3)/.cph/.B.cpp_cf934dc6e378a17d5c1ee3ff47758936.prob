@@ -1,0 +1,1 @@
+{"name":"Local: B","url":"g:\\CP\\Codeforces Round 1084 (Div. 3)\\B.cpp","tests":[{"id":1772204665545,"input":"3\n4\n1 4 2 3\n1\n100\n2\n6 7\n","output":"1\n1\n2\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"g:\\CP\\Codeforces Round 1084 (Div. 3)\\B.cpp","group":"local","local":true}

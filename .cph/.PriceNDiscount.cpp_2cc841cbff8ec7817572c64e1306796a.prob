@@ -1,0 +1,1 @@
+{"name":"Local: PriceNDiscount","url":"/media/vinayak/Coding Space/CP/PriceNDiscount.cpp","tests":[{"id":1763011399221,"input":"1\n4\n18 12 40 50\n6 8 20 45","output":"50"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/media/vinayak/Coding Space/CP/PriceNDiscount.cpp","group":"local","local":true}
